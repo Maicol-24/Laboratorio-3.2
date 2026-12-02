@@ -245,12 +245,14 @@ py -3.12 -m venv .venv
 ```
 <img width="1069" height="647" alt="Captura de pantalla 2026-12-02 a la(s) 9 09 34 a m" src="https://github.com/user-attachments/assets/b0a9ac28-8dfe-4fa5-8aaa-4a65ff045449" />
 
-
+"Se crea el entorno virtual .venv y se instalan las dependencias de requirements.txt (Flask, oracledb y python-dotenv), adaptando el comando a la terminal de macOS (zsh) con python3 y .venv/bin/pip en lugar de los comandos de PowerShell."
 ### Paso 4.2. Ejecutar el backend
 
 ```powershell
 .\.venv\Scripts\python.exe app.py
 ```
+<img width="931" height="150" alt="Captura de pantalla 2026-12-02 a la(s) 9 20 46 a m" src="https://github.com/user-attachments/assets/c58f4df0-4b45-45e6-9b67-419d96fd5483" />
+"Tras liberar el puerto 5000 (desactivando Receptor de AirPlay en macOS), se ejecuta el servidor de Flask en [http://127.0.0.1:5000](http://127.0.0.1:5000) y se comprueba en /api/estado que la conexión con el esquema ECORED responde con estado ok."
 
 Abre http://localhost:5000/api/estado. El resultado esperado es:
 
