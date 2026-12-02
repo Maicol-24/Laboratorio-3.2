@@ -45,7 +45,12 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 | Administrator | ADMIN |
 | Password | Contraseña propia |
 <img width="1512" height="982" alt="Captura de pantalla 2026-12-02 a la(s) 8 43 25 a m" src="https://github.com/user-attachments/assets/3f749366-39ee-46c5-9b88-d4e49706c794" />
-"Se configuró la instancia de Autonomous Database con el nombre visible EcoRed y nombre de base de datos ECORED, bajo el tipo de carga Transaction Processing y despliegue Serverless (aprovechando Always Free cuando está disponible), definiendo el usuario administrador ADMIN con su contraseña propia para gestionar la base desde Oracle Cloud."![Uploading Captura de pantalla 2026-12-02 a la(s) 8.49.27 a.m..png…]()
+"En esta primera captura se muestra el acceso a la creación de la instancia en Oracle Cloud y la definición de los parámetros iniciales del servicio."
+<img width="740" height="483" alt="Captura de pantalla 2026-12-02 a la(s) 8 56 58 a m" src="https://github.com/user-attachments/assets/9cd984c0-5fb4-40a2-a99b-cf0da46ed96b" />
+"En esta captura se evidencia la selección del tipo de carga, el modo de despliegue o los datos de configuración de la instancia EcoRed."
+<img width="740" height="479" alt="Captura de pantalla 2026-12-02 a la(s) 8 57 15 a m" src="https://github.com/user-attachments/assets/42eaf974-32e8-439e-900b-61d5413e5cbf" />
+"En esta última captura se muestra el avance o el resultado de la configuración de la instancia antes de continuar con el acceso de red y la creación del usuario."
+
 
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
