@@ -262,6 +262,7 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 {"esquema":"ECORED","estado":"ok"}
 ```
 
+
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
 ### Paso 4.3. Registrar una empresa
