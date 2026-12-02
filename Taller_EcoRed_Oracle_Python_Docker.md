@@ -261,7 +261,8 @@ Abre http://localhost:5000/api/estado. El resultado esperado es:
 ```json
 {"esquema":"ECORED","estado":"ok"}
 ```
-
+<img width="566" height="151" alt="imagen" src="https://github.com/user-attachments/assets/5ce87d7f-b4dd-4d5f-a654-1beebc08acce" />
+En esta captura se evidencia la respuesta de `/api/estado` confirmando la conexión activa con el esquema `ECORED`. Si llega a devolver error o tardar en cargar, verifica que la instancia esté en estado **Available**, que tu IP esté autorizada, que el descriptor TLS y las credenciales del usuario `ECORED` estén guardados en `.env` y que el servidor Flask esté corriendo.
 
 Si falla, verifica la IP autorizada, el estado Available, la cadena TLS y las credenciales.
 
