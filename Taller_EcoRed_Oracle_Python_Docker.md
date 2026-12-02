@@ -229,6 +229,9 @@ DB_USER=ECORED
 DB_PASSWORD=REEMPLAZAR
 DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
+<img width="1512" height="982" alt="Captura de pantalla 2026-12-02 a la(s) 9 06 03 a m" src="https://github.com/user-attachments/assets/55b78e5b-b4fb-49c6-8062-62c8e80f62e0" />
+"Se muestra la preparación del archivo .env con las variables DB_USER, DB_PASSWORD y DB_DSN (colocando la contraseña del usuario ECORED y el descriptor TLS completo en una sola línea sin comillas externas), verificando que no queden credenciales visibles ni expuestas en el documento o la grabación."
+
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
 
