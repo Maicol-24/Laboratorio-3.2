@@ -123,11 +123,7 @@ erDiagram
     }
 ```
 
-<img width="997" height="693" alt="Captura de pantalla 2026-12-02 a la(s) 8 45 58 a m" src="https://github.com/user-attachments/assets/97951ffb-7270-462d-81a8-d4c9caa2c76e" />
-<img width="780" height="498" alt="Captura de pantalla 2026-12-02 a la(s) 8 46 24 a m" src="https://github.com/user-attachments/assets/674f7c7b-08b7-4163-95ce-856fbb8c9db0" />
-"Se crearon las tablas EMPRESAS y MATERIALES relacionadas mediante la clave foránea id_empresa, permitiendo que una empresa registre múltiples materiales."
 
-En la hoja SQL de ECORED, ejecuta el siguiente script con **Run Script**. Las tablas se crearán en su propio esquema.
 
 ```sql
 CREATE TABLE empresas (
@@ -149,7 +145,9 @@ CREATE TABLE materiales (
         REFERENCES empresas (id_empresa)
 );
 ```
-
+<img width="997" height="693" alt="Captura de pantalla 2026-12-02 a la(s) 8 45 58 a m" src="https://github.com/user-attachments/assets/97951ffb-7270-462d-81a8-d4c9caa2c76e" />
+<img width="780" height="498" alt="Captura de pantalla 2026-12-02 a la(s) 8 46 24 a m" src="https://github.com/user-attachments/assets/674f7c7b-08b7-4163-95ce-856fbb8c9db0" />
+"Se crearon las tablas EMPRESAS y MATERIALES relacionadas mediante la clave foránea id_empresa, permitiendo que una empresa registre múltiples materiales."
 Las claves primarias identifican los registros. La clave foránea garantiza que cada material pertenezca a una empresa existente. Oracle genera los identificadores automáticamente.
 
 ### Paso 1.7. Verificar las tablas
