@@ -45,6 +45,8 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 | Administrator | ADMIN |
 | Password | Contraseña propia |
 <img width="1512" height="982" alt="Captura de pantalla 2026-12-02 a la(s) 8 43 25 a m" src="https://github.com/user-attachments/assets/3f749366-39ee-46c5-9b88-d4e49706c794" />
+"Se configuró la instancia de Autonomous Database con el nombre visible EcoRed y nombre de base de datos ECORED, bajo el tipo de carga Transaction Processing y despliegue Serverless (aprovechando Always Free cuando está disponible), definiendo el usuario administrador ADMIN con su contraseña propia para gestionar la base desde Oracle Cloud."![Uploading Captura de pantalla 2026-12-02 a la(s) 8.49.27 a.m..png…]()
+
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
 
@@ -91,6 +93,7 @@ Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED 
 ```sql
 SELECT USER FROM DUAL;
 ```
+"el Paso 1.5 (SELECT USER FROM DUAL;), lo importante es mostrar que ya cerraste la sesión de ADMIN, entraste con el usuario ECORED y confirmaste el esquema activo antes de crear las tablas."
 <img width="1207" height="782" alt="Captura de pantalla 2026-12-02 a la(s) 8 44 59 a m" src="https://github.com/user-attachments/assets/f08acbf1-9792-4a35-8bb6-a6cfbe124b18" />
 
 
@@ -119,6 +122,10 @@ erDiagram
         VARCHAR2 ubicacion
     }
 ```
+
+<img width="997" height="693" alt="Captura de pantalla 2026-12-02 a la(s) 8 45 58 a m" src="https://github.com/user-attachments/assets/97951ffb-7270-462d-81a8-d4c9caa2c76e" />
+<img width="780" height="498" alt="Captura de pantalla 2026-12-02 a la(s) 8 46 24 a m" src="https://github.com/user-attachments/assets/674f7c7b-08b7-4163-95ce-856fbb8c9db0" />
+"Se crearon las tablas EMPRESAS y MATERIALES relacionadas mediante la clave foránea id_empresa, permitiendo que una empresa registre múltiples materiales."
 
 En la hoja SQL de ECORED, ejecuta el siguiente script con **Run Script**. Las tablas se crearán en su propio esquema.
 
@@ -151,6 +158,9 @@ Las claves primarias identifican los registros. La clave foránea garantiza que 
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="932" height="578" alt="Captura de pantalla 2026-12-02 a la(s) 8 49 52 a m" src="https://github.com/user-attachments/assets/9ae09edb-1478-4566-9da8-ebe8cf4e633c" />
+
+"En el paso 1.7 revisamos con SELECT * que las tablas EMPRESAS y MATERIALES ya quedaron creadas y que al principio están vacías, y con user_tables confirmamos que pertenecen a mi usuario conectado y no a otro esquema."
 
 Al principio estarán vacías. Comprueba también que pertenecen al usuario conectado:
 
@@ -158,6 +168,8 @@ Al principio estarán vacías. Comprueba también que pertenecen al usuario cone
 SELECT table_name FROM user_tables
 WHERE table_name IN ('EMPRESAS', 'MATERIALES');
 ```
+<img width="926" height="577" alt="Captura de pantalla 2026-12-02 a la(s) 8 50 15 a m" src="https://github.com/user-attachments/assets/f804222a-fa1e-4235-9ea8-e74c6a2cd5c5" />
+"Aquí consultamos user_tables filtrando por EMPRESAS y MATERIALES para confirmar que las dos tablas pertenecen directamente al esquema de mi usuario conectado y que todo quedó en orden antes de clonar el código en la Fase 2."
 
 > 🎥 **Video de apoyo:** Login con usuario ECORED y Creación de tablas.
 >
@@ -174,7 +186,8 @@ git clone https://github.com/adanbeltran/ecored-oracle.git
 cd ecored-oracle
 code .
 ```
-
+<img width="933" height="267" alt="Captura de pantalla 2026-12-02 a la(s) 8 52 24 a m" src="https://github.com/user-attachments/assets/13ae23ba-7d51-48c1-8b32-e8fe31ea6127" />
+"En el paso 2.1 se clonó el repositorio ecored-oracle, se ingresó al directorio con cd ecored-oracle y se abrió en VS Code con code .. En el paso 2.2 se identificó la estructura del proyecto: la carpeta frontend/ con la interfaz (index.html, styles.css, app.js), app.py con el backend, requirements.txt con las dependencias y los archivos de configuración (.env.example, .gitignore, .dockerignore), sin necesidad de modificar el código del frontend o del backend."
 ### Paso 2.2. Identificar los archivos
 
 ```text
@@ -189,6 +202,8 @@ ecored-oracle/
 ├── .gitignore
 └── .dockerignore
 ```
+<img width="934" height="608" alt="Captura de pantalla 2026-12-02 a la(s) 8 53 19 a m" src="https://github.com/user-attachments/assets/4ed59712-65d9-4a34-92f4-47ff51af9126" />
+"Aquí en el paso 2.2 vemos cómo quedó organizado el proyecto en VS Code: frontend/ tiene los archivos de la interfaz, app.py maneja el backend, requirements.txt lista las librerías necesarias y tenemos .env.example, .gitignore y .dockerignore listos para configurar la conexión sin tocar el código de la app."
 
 `frontend/` contiene la interfaz; `app.py` contiene el backend; `requirements.txt` contiene las dependencias. No se requiere programar el frontend ni el backend.
 
