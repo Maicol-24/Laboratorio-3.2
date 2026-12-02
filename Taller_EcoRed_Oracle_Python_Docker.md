@@ -69,6 +69,8 @@ CREATE USER ecored IDENTIFIED BY "REEMPLAZAR_CONTRASENA";
 GRANT CREATE SESSION, CREATE TABLE TO ecored;
 ALTER USER ecored QUOTA 20M ON DATA;
 ```
+<img width="1251" height="858" alt="Captura de pantalla 2026-12-02 a la(s) 8 38 00 a m" src="https://github.com/user-attachments/assets/751feeaa-395d-430b-a790-7695cb879440" />
+"Desde la sesión de ADMIN se creó el usuario ECORED con cuota de espacio en DATA y privilegios básicos para conectarse y crear sus propias tablas."
 
 ADMIN se utiliza solamente para preparar el usuario y sus permisos. ECORED será propietario de sus tablas y el usuario de conexión de Python.
 
