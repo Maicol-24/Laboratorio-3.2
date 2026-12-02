@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker - Michael Esteban Osorio Aguilera
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
