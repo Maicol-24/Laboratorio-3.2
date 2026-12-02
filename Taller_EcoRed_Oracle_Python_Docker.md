@@ -279,6 +279,9 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 
 Pulsa **Guardar empresa**.
 
+<img width="842" height="682" alt="Captura de pantalla 2026-12-02 a la(s) 10 03 54 a m" src="https://github.com/user-attachments/assets/81568ec5-5f15-4316-b97b-6cc694daa1b3" />
+
+"ya se creo y otras mas "
 ### Paso 4.4. Registrar un material
 
 En Materiales registra:
@@ -292,7 +295,9 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1110" height="615" alt="Captura de pantalla 2026-12-02 a la(s) 10 05 20 a m" src="https://github.com/user-attachments/assets/9680a903-c271-41e2-93b7-338767d20c9a" />
 
+"ya se creo los dos carton y plastico"
 ### Paso 4.5. Verificar la información en Oracle
 
 En Database Actions, ingresa con ECORED y ejecuta:
