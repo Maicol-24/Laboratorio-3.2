@@ -350,7 +350,10 @@ Abre Docker Desktop y ejecuta en la terminal:
 docker build -t ecored-oracle:v1 .
 docker images
 ```
+<img width="1512" height="684" alt="Captura de pantalla 2026-12-02 a la(s) 10 13 55 a m" src="https://github.com/user-attachments/assets/af59b247-178a-40fc-af2c-127913b6c170" />
+<img width="1304" height="130" alt="Captura de pantalla 2026-12-02 a la(s) 10 14 10 a m" src="https://github.com/user-attachments/assets/60d0d89e-95cc-49d4-80da-b4a2a0b45d3d" />
 
+"ya aprece la imagen"
 En **Images** comprueba que aparezca `ecored-oracle:v1`.
 
 ### Paso 5.3. Ejecutar el contenedor
@@ -361,10 +364,14 @@ docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env eco
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
 
+<img width="1260" height="788" alt="Captura de pantalla 2026-12-02 a la(s) 10 18 46 a m" src="https://github.com/user-attachments/assets/51ee5490-5f70-4efa-b9b9-075df3860e5a" />
+"listo ya dejo "
+
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
 
+"paso exitoso "
 ### Paso 5.5. Comprobar la persistencia de los datos
 
 ```powershell
