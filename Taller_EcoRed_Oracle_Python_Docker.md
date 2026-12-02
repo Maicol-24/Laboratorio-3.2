@@ -44,6 +44,7 @@ Frontend base: [EcoRed estática](https://github.com/adanbeltran/ecored-estatica
 | Always Free | Activar si está disponible |
 | Administrator | ADMIN |
 | Password | Contraseña propia |
+<img width="1512" height="982" alt="Captura de pantalla 2026-12-02 a la(s) 8 43 25 a m" src="https://github.com/user-attachments/assets/3f749366-39ee-46c5-9b88-d4e49706c794" />
 
 Si Always Free no está disponible en la región principal de la cuenta, utiliza una instancia proporcionada por el docente. No contrates recursos de pago sin autorización.
 
@@ -90,6 +91,8 @@ Cierra la sesión de ADMIN. Abre la URL copiada e ingresa con el usuario ECORED 
 ```sql
 SELECT USER FROM DUAL;
 ```
+<img width="1207" height="782" alt="Captura de pantalla 2026-12-02 a la(s) 8 44 59 a m" src="https://github.com/user-attachments/assets/f08acbf1-9792-4a35-8bb6-a6cfbe124b18" />
+
 
 El resultado debe ser `ECORED`. No continúes si aparece `ADMIN`.
 
