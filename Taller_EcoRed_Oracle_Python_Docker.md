@@ -378,6 +378,8 @@ Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los regist
 docker stop ecored-container
 docker start ecored-container
 ```
+<img width="892" height="163" alt="Captura de pantalla 2026-12-02 a la(s) 10 28 04 a m" src="https://github.com/user-attachments/assets/b9330fe2-f746-4554-abe7-cb5ef4941c4d" />
+
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
