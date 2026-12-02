@@ -306,7 +306,8 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
-
+<img width="646" height="246" alt="Captura de pantalla 2026-12-02 a la(s) 10 07 27 a m" src="https://github.com/user-attachments/assets/1d4f6596-f34b-4f57-81c6-21f0d7efd450" />
+"asi es "
 Comprueba la relación entre ambas tablas:
 
 ```sql
@@ -314,7 +315,8 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
-
+<img width="1062" height="828" alt="Captura de pantalla 2026-12-02 a la(s) 10 08 52 a m" src="https://github.com/user-attachments/assets/43b99502-acf3-4119-8821-947230ab37be" />
+"ya aparecen las  dos "
 Detén el backend con `Ctrl+C`.
 
 ## Fase 5. Construir y ejecutar el contenedor Docker
@@ -334,7 +336,11 @@ EXPOSE 5000
 CMD ["python", "app.py"]
 ```
 
+
 `FROM` selecciona Python, `WORKDIR` establece la carpeta de trabajo, `COPY` copia archivos, `RUN` instala dependencias, `EXPOSE` documenta el puerto y `CMD` inicia el backend.
+
+<img width="1116" height="476" alt="Captura de pantalla 2026-12-02 a la(s) 10 10 35 a m" src="https://github.com/user-attachments/assets/c8d2593c-b03b-4c63-bfac-ebaa899eb950" />
+"ya esta listo "
 
 ### Paso 5.2. Construir la imagen
 
